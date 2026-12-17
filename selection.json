@@ -1,0 +1,48 @@
+{
+  "client": "Mboka Pay",
+  "tache": "text-classification",
+  "langue": "fr",
+  "contraintes": {
+    "usage_commercial": true,
+    "memoire_max_go": 4,
+    "materiel": "serveur CPU, 4 Go de RAM, sans GPU"
+  },
+  "candidats": [
+    {
+      "id": "A_COMPLETER/modele-1",
+      "licence": "A_COMPLETER",
+      "nb_parametres": null,
+      "taille_poids_go": 0,
+      "memoire_float32_go": null,
+      "telechargements": 0,
+      "usage_commercial": false,
+      "points_forts": "A_COMPLETER",
+      "points_faibles": "A_COMPLETER",
+      "retenu": false
+    },
+    {
+      "id": "A_COMPLETER/modele-2",
+      "licence": "A_COMPLETER",
+      "nb_parametres": null,
+      "taille_poids_go": 0,
+      "memoire_float32_go": null,
+      "telechargements": 0,
+      "usage_commercial": false,
+      "points_forts": "A_COMPLETER",
+      "points_faibles": "A_COMPLETER",
+      "retenu": false
+    },
+    {
+      "id": "A_COMPLETER/modele-3",
+      "licence": "A_COMPLETER",
+      "nb_parametres": null,
+      "taille_poids_go": 0,
+      "memoire_float32_go": null,
+      "telechargements": 0,
+      "usage_commercial": false,
+      "points_forts": "A_COMPLETER",
+      "points_faibles": "A_COMPLETER",
+      "retenu": false
+    }
+  ]
+}

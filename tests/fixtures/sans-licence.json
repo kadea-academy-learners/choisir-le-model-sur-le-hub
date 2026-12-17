@@ -1,0 +1,14 @@
+{
+  "_note": "Fiche fictive figée pour les tests : ce modèle n'existe pas sur le Hub.",
+  "id": "kadea-tests/sans-licence",
+  "downloads": 37,
+  "likes": 0,
+  "pipeline_tag": null,
+  "tags": ["transformers", "pytorch"],
+  "card_data": {"license": null, "language": null},
+  "siblings": [
+    {"rfilename": "config.json", "size": null},
+    {"rfilename": "pytorch_model.bin", "size": null}
+  ],
+  "safetensors": null
+}

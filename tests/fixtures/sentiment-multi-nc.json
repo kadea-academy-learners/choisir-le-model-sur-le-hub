@@ -1,0 +1,16 @@
+{
+  "_note": "Fiche fictive figée pour les tests : ce modèle n'existe pas sur le Hub.",
+  "id": "kadea-tests/sentiment-multi-nc",
+  "downloads": 98000,
+  "likes": 310,
+  "pipeline_tag": "text-classification",
+  "tags": ["transformers", "pytorch", "text-classification", "fr", "en", "sw", "license:cc-by-nc-4.0"],
+  "card_data": {"license": "cc-by-nc-4.0", "language": ["fr", "en", "sw"]},
+  "siblings": [
+    {"rfilename": "config.json", "size": 900},
+    {"rfilename": "pytorch_model.bin", "size": 2460000000},
+    {"rfilename": "sentencepiece.bpe.model", "size": 4800000},
+    {"rfilename": "README.md", "size": 12000}
+  ],
+  "safetensors": null
+}

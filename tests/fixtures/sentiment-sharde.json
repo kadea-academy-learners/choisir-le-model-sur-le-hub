@@ -1,0 +1,17 @@
+{
+  "_note": "Fiche fictive figée pour les tests : ce modèle n'existe pas sur le Hub.",
+  "id": "kadea-tests/sentiment-sharde",
+  "downloads": 5100,
+  "likes": 12,
+  "pipeline_tag": "text-classification",
+  "tags": ["transformers", "safetensors", "text-classification", "license:MIT"],
+  "card_data": null,
+  "siblings": [
+    {"rfilename": "config.json", "size": 1100},
+    {"rfilename": "model-00001-of-00002.safetensors", "size": 4000000000},
+    {"rfilename": "model-00002-of-00002.safetensors", "size": 1000000000},
+    {"rfilename": "model.safetensors.index.json", "size": 30000},
+    {"rfilename": "README.md", "size": 2000}
+  ],
+  "safetensors": {"total": 1250000000, "parameters": {"F32": 1250000000}}
+}

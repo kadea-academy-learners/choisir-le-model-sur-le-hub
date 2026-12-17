@@ -1,0 +1,19 @@
+{
+  "_note": "Fiche fictive figée pour les tests : ce modèle n'existe pas sur le Hub.",
+  "id": "kadea-tests/sentiment-fr-mini",
+  "downloads": 15230,
+  "likes": 42,
+  "pipeline_tag": "text-classification",
+  "tags": ["transformers", "safetensors", "text-classification", "fr", "license:apache-2.0"],
+  "card_data": {"license": "apache-2.0", "language": ["fr"]},
+  "siblings": [
+    {"rfilename": "config.json", "size": 700},
+    {"rfilename": "model.safetensors", "size": 270000000},
+    {"rfilename": "pytorch_model.bin", "size": 270100000},
+    {"rfilename": "tf_model.h5", "size": 270500000},
+    {"rfilename": "onnx/model.onnx", "size": 270000000},
+    {"rfilename": "tokenizer.json", "size": 2000000},
+    {"rfilename": "README.md", "size": 5300}
+  ],
+  "safetensors": {"total": 67000000, "parameters": {"F32": 67000000}}
+}
